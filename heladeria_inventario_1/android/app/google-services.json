@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "45858580656",
+    "project_id": "inventariohelados",
+    "storage_bucket": "inventariohelados.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:45858580656:android:ccbb41509c2a64f88f3375",
+        "android_client_info": {
+          "package_name": "com.example.heladeria_inventario_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAp9ws3FYIGXL6CkArwKXWtBfYKQLh4aLM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
